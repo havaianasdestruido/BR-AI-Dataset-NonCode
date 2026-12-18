@@ -9,10 +9,14 @@ from pathlib import Path
 SCRIPTS_DIR = Path(__file__).resolve().parent
 
 PIPELINE = [
+    "validate_dataset.py",
     "find_duplicate_questions.py",
+    "analyze_template_phrases.py",
     "chart_question_starts.py",
     "chart_answer_starts.py",
     "chart_conversation_depth.py",
+    "chart_metadata_distribution.py",
+    "chart_message_lengths.py",
 ]
 
 
